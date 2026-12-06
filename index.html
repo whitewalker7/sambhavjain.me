@@ -1,131 +1,90 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sambhav Jain</title>
-    <meta name="description" content="Staff Engineer working on AI agents. Building things.">
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-        
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
-            background: #fafafa;
-            color: #333;
-            line-height: 1.6;
-            min-height: 100vh;
-            display: flex;
-            justify-content: center;
-            padding: 60px 20px;
-        }
-        
-        .container {
-            max-width: 600px;
-            width: 100%;
-        }
-        
-        h1 {
-            font-size: 2rem;
-            font-weight: 600;
-            margin-bottom: 0.5rem;
-        }
-        
-        .tagline {
-            color: #666;
-            margin-bottom: 2rem;
-        }
-        
-        .bio {
-            margin-bottom: 2rem;
-        }
-        
-        .links {
-            margin-bottom: 3rem;
-        }
-        
-        .links a {
-            display: inline-block;
-            color: #333;
-            text-decoration: none;
-            margin-right: 1.5rem;
-            margin-bottom: 0.5rem;
-            border-bottom: 1px solid #ccc;
-        }
-        
-        .links a:hover {
-            border-bottom-color: #333;
-        }
-        
-        h2 {
-            font-size: 1.2rem;
-            font-weight: 600;
-            margin-bottom: 1rem;
-            margin-top: 2rem;
-        }
-        
-        .posts {
-            list-style: none;
-        }
-        
-        .posts li {
-            margin-bottom: 1rem;
-        }
-        
-        .posts a {
-            color: #333;
-            text-decoration: none;
-            border-bottom: 1px solid #ccc;
-        }
-        
-        .posts a:hover {
-            border-bottom-color: #333;
-        }
-        
-        .posts .date {
-            color: #999;
-            font-size: 0.9rem;
-            margin-left: 0.5rem;
-        }
-        
-        footer {
-            margin-top: 4rem;
-            color: #999;
-            font-size: 0.9rem;
-        }
-    </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sambhav Jain</title>
+  <meta name="description" content="Sambhav Jain builds AI agents at Salesforce. Explore his Kumaoni translator, play Aryavarta, or dig into KVRouteBench.">
+  <style>
+    :root {
+      --paper: #faf9f5;
+      --ink: #202a27;
+      --muted: #505c55;
+      --green: #245c48;
+      --rule: #cbd2c8;
+      --serif: Georgia, 'Noto Serif', serif;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 1rem/1.55 system-ui, sans-serif; }
+    .page { width: min(48rem, calc(100% - 2.5rem)); margin: 0 auto; padding: clamp(2rem, 5vw, 4rem) 0 2rem; }
+    h1, h2, h3, p { margin: 0; }
+    h1, h3 { font-family: var(--serif); font-weight: 500; line-height: 1.15; }
+    h1 { font-size: clamp(2.65rem, 7vw, 4.25rem); letter-spacing: -.055em; }
+    header p { margin-top: .65rem; color: var(--muted); font-size: 1.1rem; }
+    main { margin-top: 2.25rem; }
+    h2, time { font: .78rem/1.4 ui-monospace, monospace; color: var(--muted); }
+    h2 { padding-top: .65rem; border-top: 1px solid var(--ink); text-transform: uppercase; letter-spacing: .11em; }
+    h3 { font-size: 1.65rem; letter-spacing: -.035em; }
+    a { color: var(--green); text-underline-offset: .22em; text-decoration-thickness: 1px; }
+    a:hover { text-decoration-thickness: 2px; }
+    a:focus-visible { outline: 2px solid var(--green); outline-offset: 3px; }
+    .feature { padding: 1.2rem 0 1rem; }
+    .feature h3 { font-size: clamp(2rem, 5vw, 2.7rem); }
+    article p { color: var(--muted); margin-top: .4rem; }
+
+    .action, footer a, .writing a { display: inline-flex; align-items: center; min-height: 44px; }
+    .action { font-weight: 600; font-size: .94rem; }
+    .project { border-top: 1px solid var(--rule); padding: 1.15rem 0; display: grid; grid-template-columns: 11rem 1fr; gap: 1rem; align-items: baseline; }
+    .project h3 a { display: inline-block; min-height: 44px; color: var(--ink); }
+    .project p { margin: 0; }
+    .writing { margin-top: 1.2rem; }
+    .post, footer, footer nav { display: flex; align-items: baseline; flex-wrap: wrap; }
+    .post { justify-content: space-between; gap: 0 1rem; margin-top: .4rem; }
+    footer { border-top: 1px solid var(--rule); margin-top: 1.65rem; justify-content: space-between; gap: 0 1rem; padding-top: .45rem; color: var(--muted); font-size: .9rem; }
+    footer nav { gap: 0 1.15rem; }
+    @media (max-width: 38rem) {
+      .project { display: block; }
+      .project h3 a { display: inline-flex; align-items: center; }
+
+      footer { flex-direction: column; }
+    }
+  </style>
 </head>
 <body>
-    <div class="container">
-        <h1>Sambhav Jain</h1>
-        <p class="tagline">Staff Engineer • AI Agents</p>
-        
-        <p class="bio">
-            Building AI agents at Salesforce. Writing about what I learn along the way.
-        </p>
-        
-        <div class="links">
-            <a href="/linkedin">LinkedIn</a>
-            <a href="/github">GitHub</a>
-            <a href="/twitter">Twitter</a>
-            <a href="mailto:sambhavjain777@gmail.com">Email</a>
-        </div>
-        
-        <h2>Writing</h2>
-        <ul class="posts">
-            <li>
-                <a href="/posts/building-personal-ai-agent">Building a Personal AI Agent</a>
-                <span class="date">Feb 2026</span>
-            </li>
-            <!-- Add more posts here -->
-        </ul>
-        
-        <footer>
-            <p>sambhavjain.me</p>
-        </footer>
-    </div>
+  <div class="page">
+    <header>
+      <h1>Sambhav Jain</h1>
+      <p>I'm a staff engineer at Salesforce, where I build AI agents.</p>
+    </header>
+    <main>
+      <section aria-labelledby="projects">
+        <h2 id="projects">Projects</h2>
+        <article class="feature">
+          <h3>Kumaoni Translator</h3>
+          <p>Speak or type a sentence in Hindi or English to get it back in Kumaoni.</p>
+
+          <a class="action" href="https://kumaoni.xyz/">Try the translator</a>
+        </article>
+        <article class="project">
+          <h3><a href="https://aryavarta.fun/">Aryavarta</a></h3>
+          <p>Escape a burning palace with the Pandavas in a story game drawn from Indian epics and folklore. Play solo or with friends.</p>
+        </article>
+        <article class="project">
+          <h3><a href="https://github.com/whitewalker7/kvroutebench">KVRouteBench</a></h3>
+          <p>Does an LLM reply sooner if it’s already seen the start of your prompt? Replay a routing experiment and inspect the timings for each request.</p>
+        </article>
+      </section>
+      <section class="writing" aria-labelledby="writing">
+        <h2 id="writing">Writing</h2>
+        <div class="post"><a href="/posts/building-personal-ai-agent">Building a Personal AI Agent</a><time datetime="2026-02">Feb 2026</time></div>
+      </section>
+    </main>
+    <footer>
+      <span>sambhavjain.me</span>
+      <nav aria-label="Contact and profiles">
+        <a href="/linkedin">LinkedIn</a><a href="/github">GitHub</a><a href="/twitter">Twitter</a><a href="mailto:sambhavjain777@gmail.com">Email</a>
+      </nav>
+    </footer>
+  </div>
 </body>
 </html>
